@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+
+mistralai
+
+langchain
+langchain-mistralai
+langchain-community
+
+chromadb
+
+pypdf
+python-dotenv
+
+python-multipart
+
