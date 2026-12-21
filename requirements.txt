@@ -6,6 +6,7 @@ mistralai
 langchain
 langchain-mistralai
 langchain-community
+langchain-google-genai
 
 chromadb
 
